@@ -1,0 +1,19 @@
+.card img{
+    width: 270px;
+    height: 280px;
+}
+.card h5{
+    font-size: 15px;
+    margin-top: 5px;
+    padding-bottom: 2px;
+}
+.card{
+    margin: 60px;
+    margin-right: 20px;
+    margin-left: 700px;
+    margin-top: 150px;
+}
+.card p{
+    margin-top: 2px;
+    margin-bottom: 5px;
+}
